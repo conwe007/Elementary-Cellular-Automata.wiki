@@ -1,7 +1,7 @@
 Here are a few video examples of the program running. Selected options are: -c 40 -t 40 -i 0.1 -s 20 -l 200 and a different rule for each.
 
 Rule 30:
-![Rule 30](https://imgur.com/fGHMwim.gif)
+![Rule 30](https://imgur.com/fGHMwim.gif "Rule 30")
 
 Rule 60:
 ![Rule 60](https://imgur.com/UGGUwHB.gif)
