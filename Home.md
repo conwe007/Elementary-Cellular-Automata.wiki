@@ -1,6 +1,8 @@
 # Cellular Automata
 Here are a few video examples of the program running. Selected options are:
+```bash
 -c 40 -t 40 -i 0.1 -s 20 -l 200
+```
 and a different rule for each.
 
 ### Rule 30:
